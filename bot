@@ -1,0 +1,3 @@
+fortera_coinbase_bot_v2.py   ← the bot
+requirements.txt              ← the two dependencies
+Procfile                      ← tells Railway how to start it
